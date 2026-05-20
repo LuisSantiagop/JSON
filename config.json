@@ -1,0 +1,50 @@
+{
+    "estacion_actual": "KOOPS_PILLAR_B_DERECHAS",
+    "estaciones": {
+        "KOOPS_PILLAR_B_DERECHAS": {
+            "ruta_base": "\\\\Labels-a\\LABELS AUDI\\KOOPS_SWITCH",
+            "archivo_etiqueta_nlbl": "Etiqueta AUDI Pillar B Plastico Derechas.nlbl",
+            "descripcion": "Pilar B - Lado Derecho"
+        }
+    },
+    "nicelabel": {
+        "ruta_ejecutable": "C:\\Program Files\\NiceLabel\\NiceLabel 10\\bin.net\\NiceLabelPrint.exe",
+        "ruta_alternativa": "C:\\Program Files (x86)\\NiceLabel\\NiceLabel 10\\NiceLabelPrint.exe",
+        "archivo_etiqueta_por_estacion": true,
+        "tiempo_espera_inicio": 30,
+        "max_intentos_espera": 30
+    },
+    "seguridad": {
+        "contrasena_admin": "admin123",
+        "contrasena_cerrar": "Cierre12%",
+        "intentos_maximos": 10,
+        "tiempo_bloqueo_intentos": 300
+    },
+    "sql_server": {
+        "driver": "ODBC Driver 18 for SQL Server",
+        "server": "10.20.10.6",
+        "database": "PVLSAP",
+        "username": "NicelabelDB",
+        "password": "Papal0apan",
+        "encrypt": "yes",
+        "trust_certificate": "yes"
+    },
+    "coordenadas": {
+        "mouse_clic_inicial": {"x": 206, "y": 1006},
+        "campo_fila_excel": {"x": 230, "y": 1015},
+        "area_captura_etiqueta": {"x": 760, "y": 234, "width": 1180, "height": 860}
+    },
+    "tiempos": {
+        "bloqueo_escritura": 1.5,
+        "bloqueo_tab": 1.0,
+        "bloqueo_enter": 1.0,
+        "espera_entre_teclas": 0.1
+    },
+    "base_datos_local": {
+        "archivo_db_principal": "auditek_sistema.db",
+        "archivo_sesion": "sesion_guardada.db"
+    },
+    "archivos_excel": {
+        "nombre_archivo": "Etiqueta AUDI interna.xlsx"
+    }
+}
